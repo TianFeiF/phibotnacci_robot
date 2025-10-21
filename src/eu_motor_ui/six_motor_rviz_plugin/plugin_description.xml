@@ -1,0 +1,7 @@
+<library path="six_motor_rviz_plugin">
+  <class name="eu_motor_control/SixMotorPanel" type="eu_motor_control::SixMotorPanel" base_class_type="rviz_common::Panel">
+    <description>
+      A six-motor control panel with tabs: Init, Position(1), Velocity(2&3), Torque(4&5), Monitor, and Emergency.
+    </description>
+  </class>
+</library>

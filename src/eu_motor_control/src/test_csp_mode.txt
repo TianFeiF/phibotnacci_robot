@@ -1,0 +1,59 @@
+#include <iostream>
+#include "../include/eu_ethercat.h"
+#include <iomanip>
+#include <thread>
+#include <csignal>
+#include <mutex>
+
+// csp模式控制示例程序
+
+huint8 slave = 1;
+void signal_handler(int signal)
+{
+    eth_disable(slave);
+    eth_freeDLL();
+    exit(1);
+}
+
+int main()
+{
+    signal(SIGINT, signal_handler);
+    int slaveCnt;
+    int ms = 4;
+    if (ETH_SUCCESS != eth_initDLL("enp1s0", ms, &slaveCnt))
+    {
+        std::cout << "[error]open failed!" << std::endl;
+        eth_freeDLL();
+        return -1;
+    }
+    if (ETH_SUCCESS != eth_setOperateMode(slave, eth_OperateMode_CyclicSyncPosition))
+    {
+        std::cout << "[error]set operate mode failed!" << std::endl;
+        eth_freeDLL();
+        return -1;
+    }
+    hint32 startPos;
+    if (ETH_SUCCESS != eth_getActualPosition(slave, &startPos))
+    {
+        std::cout << "[error]set operate mode failed!" << std::endl;
+        eth_freeDLL();
+        return -1;
+    }
+    eth_setTargetPosition(slave, startPos);
+    if (ETH_SUCCESS != eth_enable(slave))
+    {
+        std::cout << "[error]enable failed!" << std::endl;
+        eth_freeDLL();
+        return -1;
+    }
+
+    hint32 targetPos = startPos;
+    while (1)
+    {
+        if (ETH_SUCCESS != eth_setTargetPosition(slave, targetPos))
+            std::cout << "[error]set targetPos failed!" << std::endl;
+        targetPos += 300;
+        std::this_thread::sleep_for(std::chrono::milliseconds(ms));
+    }
+    return 0;
+}

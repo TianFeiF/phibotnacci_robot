@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<library path="controller_switch_panel">
+  <class name="dual_arm_controller_switch/ControllerSwitchPanel" 
+         type="dual_arm_controller_switch::ControllerSwitchPanel" 
+         base_class_type="rviz_common::Panel">
+    <description>
+      双臂机械臂控制器切换面板 - 在RViz中提供图形化的控制器模式切换功能
+    </description>
+  </class>
+</library> 

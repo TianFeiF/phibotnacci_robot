@@ -1,0 +1,11 @@
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/uninstall.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/monitor_system_uninstall.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/monitor_gui.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/test.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/edit_cache.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/rebuild_cache.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/list_install_components.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/install.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/install/local.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/install/strip.dir
+/home/phi/phibotnacci_robot/src/monitor_system/build/CMakeFiles/monitor_gui_autogen.dir

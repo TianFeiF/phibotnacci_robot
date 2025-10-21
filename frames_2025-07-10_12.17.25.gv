@@ -1,0 +1,21 @@
+digraph G {
+"world" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "base_link_active_link"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"base_link_active_link" -> "base_link_follow_link"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"base_link_follow_link" -> "left_link_1"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"left_link_1" -> "left_link_2"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"left_link_2" -> "left_link_3"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"left_link_3" -> "left_link_4"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"left_link_4" -> "left_link_5"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"left_link_5" -> "left_link_6"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"base_link_follow_link" -> "right_link_1"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"right_link_1" -> "right_link_2"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"right_link_2" -> "right_link_3"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"right_link_3" -> "right_link_4"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"right_link_4" -> "right_link_5"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+"right_link_5" -> "right_link_6"[label=" Broadcaster: default_authority\nAverage rate: 18.25\nBuffer length: 4.0\nMost recent transform: 1752121045.257459\nOldest transform: 1752121041.257469\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1752121045.2672427"[ shape=plaintext ] ;
+}->"world";
+}

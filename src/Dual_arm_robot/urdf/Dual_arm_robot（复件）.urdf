@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Dual_arm_robot">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.00165446782831565 -0.140444897847271 -0.345998753658266"
+        rpy="0 0 0" />
+      <mass
+        value="261.412029438914" />
+      <inertia
+        ixx="462.599043348857"
+        ixy="-7.16426652615456E-05"
+        ixz="-2.34531708161984E-06"
+        iyy="0.141304308786651"
+        iyz="0.00116723827869442"
+        izz="462.66427388448" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="base_link_follow_link">
+    <inertial>
+      <origin
+        xyz="-0.00213288711380335 -5.32344789860861E-07 0.0863844468734542"
+        rpy="0 0 0" />
+      <mass
+        value="4.46652232671717" />
+      <inertia
+        ixx="0.0336324402785715"
+        ixy="9.75045519917316E-08"
+        ixz="4.79653584070852E-05"
+        iyy="0.0324456104705563"
+        iyz="-4.46044971103853E-06"
+        izz="0.00732097967872091" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/base_link_follow_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/base_link_follow_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_link_follow_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.255 -0.436"
+      rpy="0 0 -3.1416" />
+    <parent
+      link="base_link" />
+    <child
+      link="base_link_follow_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_link_1">
+    <inertial>
+      <origin
+        xyz="-0.0309083222101782 -0.00130292381298611 0.0471876124591676"
+        rpy="0 0 0" />
+      <mass
+        value="0.654396991317018" />
+      <inertia
+        ixx="0.000538263874179454"
+        ixy="-6.50864400084171E-05"
+        ixz="0.000103775812363173"
+        iyy="0.00162125071995082"
+        iyz="6.36578017435441E-06"
+        izz="0.0015152725832951" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint_1"
+    type="revolute">
+    <origin
+      xyz="0 0.1697 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="base_link_follow_link" />
+    <child
+      link="right_link_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_link_2">
+    <inertial>
+      <origin
+        xyz="-5.3006023162383E-07 -0.168523008258357 -0.0445590861850345"
+        rpy="0 0 0" />
+      <mass
+        value="1.60805175754553" />
+      <inertia
+        ixx="0.0279378025803893"
+        ixy="-7.65899368167637E-08"
+        ixz="-1.0178184274994E-08"
+        iyy="0.00104839977061314"
+        iyz="-1.6499193470511E-06"
+        izz="0.0281183449944875" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint_2"
+    type="revolute">
+    <origin
+      xyz="-0.086 -0.032399 0.0525"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="right_link_1" />
+    <child
+      link="right_link_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_link_3">
+    <inertial>
+      <origin
+        xyz="0.034431496568301 -0.0109269711717584 0.0400798973167904"
+        rpy="0 0 0" />
+      <mass
+        value="0.641056877652912" />
+      <inertia
+        ixx="0.000524950869931174"
+        ixy="0.000252795582302323"
+        ixz="-0.00016017925313687"
+        iyy="0.000966450525670475"
+        iyz="6.35986069950896E-05"
+        izz="0.00105980986226216" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint_3"
+    type="revolute">
+    <origin
+      xyz="0 -0.38 -0.013001"
+      rpy="0 0 0" />
+    <parent
+      link="right_link_2" />
+    <child
+      link="right_link_3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="2.5307"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_link_4">
+    <inertial>
+      <origin
+        xyz="-6.04172306489792E-08 -0.030480255455966 0.148404820961172"
+        rpy="0 0 0" />
+      <mass
+        value="0.916115882276582" />
+      <inertia
+        ixx="0.00963761082494708"
+        ixy="-5.59945071439176E-09"
+        ixz="5.72937482882117E-09"
+        iyy="0.0090281334718422"
+        iyz="0.00228402218857912"
+        izz="0.00109569982448753" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint_4"
+    type="revolute">
+    <origin
+      xyz="0.069 -0.0592 0.0457"
+      rpy="1.5708 0 0" />
+    <parent
+      link="right_link_3" />
+    <child
+      link="right_link_4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_link_5">
+    <inertial>
+      <origin
+        xyz="-4.8256E-06 -0.025126 0.041343"
+        rpy="0 0 0" />
+      <mass
+        value="0.34505" />
+      <inertia
+        ixx="0.00046529"
+        ixy="-5.6198E-09"
+        ixz="-7.3998E-10"
+        iyy="0.00019923"
+        iyz="6.4222E-05"
+        izz="0.00041237" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint_5"
+    type="revolute">
+    <origin
+      xyz="0 -0.0486 0.3458"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="right_link_4" />
+    <child
+      link="right_link_5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_link_6">
+    <inertial>
+      <origin
+        xyz="0.015392 -0.0016762 0.088382"
+        rpy="0 0 0" />
+      <mass
+        value="0.48662" />
+      <inertia
+        ixx="0.00045527"
+        ixy="-1.5438E-07"
+        ixz="9.2391E-07"
+        iyy="0.00035736"
+        iyz="5.9614E-07"
+        izz="0.00020122" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/right_link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint_6"
+    type="revolute">
+    <origin
+      xyz="0 -0.085999 0.0486"
+      rpy="1.5708 0 0" />
+    <parent
+      link="right_link_5" />
+    <child
+      link="right_link_6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-6.2831"
+      upper="6.2831"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_link_1">
+    <inertial>
+      <origin
+        xyz="-0.0309083229392233 -0.00130292446419194 0.0471876120151901"
+        rpy="0 0 0" />
+      <mass
+        value="0.654396993018065" />
+      <inertia
+        ixx="0.000538263853776025"
+        ixy="-6.50864182333376E-05"
+        ixz="0.000103775799563596"
+        iyy="0.00162125074186078"
+        iyz="6.36577809408586E-06"
+        izz="0.0015152725619577" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint_1"
+    type="revolute">
+    <origin
+      xyz="0 -0.1697 0"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link_follow_link" />
+    <child
+      link="left_link_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_link_2">
+    <inertial>
+      <origin
+        xyz="-5.30900190157113E-07 -0.168523008258411 -0.0445590861850307"
+        rpy="0 0 0" />
+      <mass
+        value="1.60805175754627" />
+      <inertia
+        ixx="0.0279378025804032"
+        ixy="-7.67239482253014E-08"
+        ixz="-1.01781932925257E-08"
+        iyy="0.00104839977061375"
+        iyz="-1.64991934635921E-06"
+        izz="0.0281183449945023" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint_2"
+    type="revolute">
+    <origin
+      xyz="-0.086 -0.032399 0.0525"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="left_link_1" />
+    <child
+      link="left_link_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_link_3">
+    <inertial>
+      <origin
+        xyz="0.034431496568301 -0.0109269711671034 0.0400798973167901"
+        rpy="0 0 0" />
+      <mass
+        value="0.641056877652898" />
+      <inertia
+        ixx="0.00052495086993116"
+        ixy="0.000252795582302324"
+        ixz="-0.000160179253136865"
+        iyy="0.000966450525670458"
+        iyz="6.35986069950941E-05"
+        izz="0.00105980986226215" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint_3"
+    type="revolute">
+    <origin
+      xyz="0 -0.38 -0.013001"
+      rpy="0 0 0" />
+    <parent
+      link="left_link_2" />
+    <child
+      link="left_link_3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="2.5307"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_link_4">
+    <inertial>
+      <origin
+        xyz="-6.04167058361471E-08 -0.0304802553973181 0.148404820954862"
+        rpy="0 0 0" />
+      <mass
+        value="0.916115882255784" />
+      <inertia
+        ixx="0.00963761082490284"
+        ixy="-5.59943674738584E-09"
+        ixz="5.72935640424967E-09"
+        iyy="0.00902813347360884"
+        iyz="0.00228402218540701"
+        izz="0.00109569982264795" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint_4"
+    type="revolute">
+    <origin
+      xyz="0.069 -0.0592 0.0457"
+      rpy="1.5708 0 0" />
+    <parent
+      link="left_link_3" />
+    <child
+      link="left_link_4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_link_5">
+    <inertial>
+      <origin
+        xyz="-4.82556252093605E-06 -0.0251257295278773 0.0413434964853613"
+        rpy="0 0 0" />
+      <mass
+        value="0.345050644930619" />
+      <inertia
+        ixx="0.000465291501964577"
+        ixy="-5.61982386010253E-09"
+        ixz="-7.399821957696E-10"
+        iyy="0.000199227777697754"
+        iyz="6.4221971956746E-05"
+        izz="0.000412368097032985" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint_5"
+    type="revolute">
+    <origin
+      xyz="0 -0.0486 0.3458"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="left_link_4" />
+    <child
+      link="left_link_5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_link_6">
+    <inertial>
+      <origin
+        xyz="0.0244090798206638 -0.0034254867373022 0.0385780813252834"
+        rpy="0 0 0" />
+      <mass
+        value="0.238962662420003" />
+      <inertia
+        ixx="0.00010155839594236"
+        ixy="-8.81101235151863E-08"
+        ixz="-5.31498086047848E-07"
+        iyy="6.70901545340935E-05"
+        iyz="1.97416267329897E-07"
+        izz="0.00013712313990395" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Dual_arm_robot/meshes/left_link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint_6"
+    type="revolute">
+    <origin
+      xyz="0 -0.085999 0.0486"
+      rpy="1.5708 0 0" />
+    <parent
+      link="left_link_5" />
+    <child
+      link="left_link_6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-6.2831"
+      upper="6.2831"
+      effort="100"
+      velocity="1" />
+  </joint>
+</robot>
